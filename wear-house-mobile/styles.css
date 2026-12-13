@@ -48,13 +48,19 @@ body {
 }
 
 .hero {
-  min-height: 88dvh;
+  min-height: auto;
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
-  padding: max(24px, env(safe-area-inset-top)) 20px 36px;
+  padding: max(28px, env(safe-area-inset-top)) 20px 28px;
   position: relative;
   overflow: hidden;
+}
+
+@media (min-height: 720px) and (max-width: 700px) {
+  .hero {
+    min-height: 72dvh;
+  }
 }
 
 .hero::before {
@@ -85,10 +91,12 @@ body {
   font-family: var(--font-display);
   font-size: clamp(2.6rem, 11vw, 3.6rem);
   font-weight: 700;
-  letter-spacing: -0.03em;
+  letter-spacing: -0.01em;
   line-height: 0.95;
   margin: 0 0 18px;
   animation: rise 0.8s ease both;
+  font-feature-settings: "kern" 1, "liga" 1;
+  text-rendering: optimizeLegibility;
 }
 
 .headline {
