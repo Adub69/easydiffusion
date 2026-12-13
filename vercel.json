@@ -1,0 +1,21 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/", "destination": "/wear-house-mobile/index.html" },
+    { "source": "/manifest.webmanifest", "destination": "/wear-house-mobile/manifest.webmanifest" },
+    { "source": "/favicon.png", "destination": "/wear-house-mobile/favicon.png" },
+    { "source": "/catalog.json", "destination": "/wear-house-mobile/catalog.json" },
+    { "source": "/styles.css", "destination": "/wear-house-mobile/styles.css" },
+    { "source": "/app.js", "destination": "/wear-house-mobile/app.js" },
+    { "source": "/thumbs/:path*", "destination": "/wear-house-mobile/thumbs/:path*" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=300" }
+      ]
+    }
+  ]
+}

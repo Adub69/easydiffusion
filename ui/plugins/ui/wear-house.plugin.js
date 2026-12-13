@@ -404,6 +404,16 @@
                     color: #1a120a;
                     box-shadow: 0 8px 24px rgba(0,0,0,0.35);
                 }
+                #wear-house-generate {
+                    width: 100%;
+                    min-height: 48px;
+                }
+            }
+            .wear-house-generate-row {
+                margin-top: 4px;
+            }
+            #wear-house-generate {
+                width: 100%;
             }
             @media screen and (min-width: 701px) {
                 #wear-house-mobile-fab {
@@ -462,6 +472,9 @@
                     <button type="button" class="tertiaryButton smallButton" id="wear-house-apply-anatomy">Apply anatomy core</button>
                 </div>
                 <div class="preset-grid">${presetButtons}</div>
+                <div class="wear-house-row wear-house-generate-row">
+                    <button type="button" class="primaryButton" id="wear-house-generate">Generate with Wear House</button>
+                </div>
                 <div id="wear-house-status"></div>
             </div>
         `
@@ -546,6 +559,24 @@
 
         panel.querySelectorAll(".wear-house-preset").forEach((btn) => {
             btn.addEventListener("click", () => applyPreset(btn.dataset.preset))
+        })
+
+        panel.querySelector("#wear-house-generate").addEventListener("click", () => {
+            applyPhysicsLevel(settings.physicsLevel)
+            if (settings.autoAnatomy) {
+                applyTagList(ANATOMY_CORE)
+            }
+            flashStatus("Generating…")
+            if (typeof makeImage === "function") {
+                makeImage()
+            } else {
+                const makeBtn = document.querySelector("#makeImage")
+                if (makeBtn) {
+                    makeBtn.click()
+                } else {
+                    flashStatus("Make Image control not found")
+                }
+            }
         })
     }
 
