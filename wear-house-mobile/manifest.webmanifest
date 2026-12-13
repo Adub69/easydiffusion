@@ -1,0 +1,10 @@
+{
+  "name": "Wear House",
+  "short_name": "Wear House",
+  "description": "Anatomy, body physics, and fashion graphics for mobile",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0e1218",
+  "theme_color": "#0e1218",
+  "orientation": "portrait-primary"
+}
