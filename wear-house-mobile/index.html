@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#0e1218" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <meta name="description" content="Wear House — browse anatomy, body physics, and fashion graphics on mobile." />
+  <meta name="description" content="Wear House — generate fashion looks with anatomy and cloth physics on mobile." />
   <link rel="icon" href="favicon.png" />
   <title>Wear House</title>
   <link rel="manifest" href="manifest.webmanifest" />
@@ -20,19 +20,68 @@
 
   <header class="hero">
     <p class="brand">Wear House</p>
-    <h1 class="headline">Anatomy &amp; cloth physics, pocket-side.</h1>
-    <p class="lede">Browse the graphics pack on your phone — presets, figure anatomy, and fabric dynamics for fashion renders.</p>
+    <h1 class="headline">Anatomy &amp; cloth physics, made to generate.</h1>
+    <p class="lede">Pick a pack look, then generate a fashion render on your phone.</p>
     <div class="hero-cta">
-      <a class="btn primary" href="#presets">Open presets</a>
-      <a class="btn ghost" href="#catalog">Browse catalog</a>
+      <a class="btn primary" href="#studio">Generate</a>
+      <a class="btn ghost" href="#presets">Browse packs</a>
     </div>
   </header>
 
   <main>
+    <section id="studio" class="section studio">
+      <div class="section-head">
+        <h2>Studio</h2>
+        <p>Describe the subject, stack Wear House tags, then generate.</p>
+      </div>
+
+      <label class="field">
+        <span>Subject</span>
+        <textarea id="subject-input" rows="3" placeholder="a woman in a long coat on a rainy street, full body, fashion photography"></textarea>
+      </label>
+
+      <div class="field">
+        <span>Active pack tags</span>
+        <div id="active-tags" class="tag-list active-tags"></div>
+        <button type="button" class="btn ghost small" id="clear-tags">Clear tags</button>
+      </div>
+
+      <div class="field row-fields">
+        <label>
+          Aspect
+          <select id="aspect-select">
+            <option value="768x1152" selected>Portrait</option>
+            <option value="1024x1024">Square</option>
+            <option value="1152x768">Landscape</option>
+          </select>
+        </label>
+        <label>
+          Physics boost
+          <select id="physics-boost">
+            <option value="off">Off</option>
+            <option value="subtle">Subtle</option>
+            <option value="standard" selected>Standard</option>
+            <option value="cinematic">Cinematic</option>
+          </select>
+        </label>
+      </div>
+
+      <button type="button" class="btn primary full" id="generate-btn">Generate look</button>
+      <p id="generate-status" class="generate-status" aria-live="polite"></p>
+
+      <div id="result-stage" class="result-stage" hidden>
+        <img id="result-image" alt="Generated Wear House look" />
+        <div class="result-actions">
+          <a class="btn ghost" id="result-open" href="#" target="_blank" rel="noopener">Open full size</a>
+          <button type="button" class="btn ghost" id="result-again">Generate again</button>
+        </div>
+      </div>
+    </section>
+
     <section id="presets" class="section">
       <div class="section-head">
         <h2>Presets</h2>
-        <p>Tap a look to preview its prompt stack.</p>
+        <p>Tap to load tags into Studio, then generate.</p>
       </div>
       <div id="preset-list" class="preset-rail" role="list"></div>
     </section>
@@ -40,7 +89,7 @@
     <section id="catalog" class="section">
       <div class="section-head">
         <h2>Catalog</h2>
-        <p>Filter by anatomy, physics, or fashion.</p>
+        <p>Add individual anatomy, physics, or fashion tags.</p>
       </div>
       <div class="filter-bar" role="tablist" aria-label="Catalog filters">
         <button class="chip active" data-filter="all" role="tab" aria-selected="true">All</button>
@@ -53,7 +102,7 @@
 
     <section class="section tip-section">
       <h2>In Easy Diffusion</h2>
-      <p>On your desktop UI, open the <strong>Wear House</strong> button by the prompt — Anatomy Guard, physics levels, and these same presets live there.</p>
+      <p>Desktop Wear House can apply the same packs and run <strong>Make Image</strong> on your local models.</p>
     </section>
   </main>
 
@@ -65,15 +114,16 @@
       <h3 id="sheet-title"></h3>
       <p id="sheet-meta" class="sheet-meta"></p>
       <ul id="sheet-tags" class="tag-list"></ul>
-      <button class="btn primary full" type="button" id="sheet-copy">Copy prompt tags</button>
+      <button class="btn primary full" type="button" id="sheet-use">Use in Studio</button>
+      <button class="btn ghost full" type="button" id="sheet-copy">Copy prompt tags</button>
       <button class="btn ghost full" type="button" data-close>Close</button>
     </div>
   </div>
 
   <nav class="bottom-nav" aria-label="Primary">
+    <a href="#studio" data-nav="studio"><span>Generate</span></a>
     <a href="#presets" data-nav="presets"><span>Presets</span></a>
     <a href="#catalog" data-nav="catalog"><span>Catalog</span></a>
-    <button type="button" id="install-hint"><span>Install</span></button>
   </nav>
 
   <script src="app.js"></script>
