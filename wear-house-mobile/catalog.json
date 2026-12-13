@@ -1,0 +1,312 @@
+{
+  "modifiers": [
+    {
+      "category": "Anatomy",
+      "id": "correct_anatomy",
+      "name": "Correct Anatomy",
+      "thumb": "thumbs/anatomy/correct_anatomy.png",
+      "kind": "anatomy"
+    },
+    {
+      "category": "Anatomy",
+      "id": "natural_proportions",
+      "name": "Natural Proportions",
+      "thumb": "thumbs/anatomy/natural_proportions.png",
+      "kind": "anatomy"
+    },
+    {
+      "category": "Anatomy",
+      "id": "detailed_musculature",
+      "name": "Detailed Musculature",
+      "thumb": "thumbs/anatomy/detailed_musculature.png",
+      "kind": "anatomy"
+    },
+    {
+      "category": "Anatomy",
+      "id": "accurate_hands",
+      "name": "Accurate Hands",
+      "thumb": "thumbs/anatomy/accurate_hands.png",
+      "kind": "anatomy"
+    },
+    {
+      "category": "Anatomy",
+      "id": "accurate_feet",
+      "name": "Accurate Feet",
+      "thumb": "thumbs/anatomy/accurate_feet.png",
+      "kind": "anatomy"
+    },
+    {
+      "category": "Anatomy",
+      "id": "realistic_skin_texture",
+      "name": "Realistic Skin Texture",
+      "thumb": "thumbs/anatomy/realistic_skin_texture.png",
+      "kind": "anatomy"
+    },
+    {
+      "category": "Anatomy",
+      "id": "balanced_pose",
+      "name": "Balanced Pose",
+      "thumb": "thumbs/anatomy/balanced_pose.png",
+      "kind": "anatomy"
+    },
+    {
+      "category": "Anatomy",
+      "id": "anatomically_correct_face",
+      "name": "Anatomically Correct Face",
+      "thumb": "thumbs/anatomy/anatomically_correct_face.png",
+      "kind": "anatomy"
+    },
+    {
+      "category": "Anatomy",
+      "id": "defined_collarbones",
+      "name": "Defined Collarbones",
+      "thumb": "thumbs/anatomy/defined_collarbones.png",
+      "kind": "anatomy"
+    },
+    {
+      "category": "Anatomy",
+      "id": "natural_weight_distribution",
+      "name": "Natural Weight Distribution",
+      "thumb": "thumbs/anatomy/natural_weight_distribution.png",
+      "kind": "anatomy"
+    },
+    {
+      "category": "Body Physics",
+      "id": "realistic_cloth_physics",
+      "name": "Realistic Cloth Physics",
+      "thumb": "thumbs/physics/realistic_cloth_physics.png",
+      "kind": "physics"
+    },
+    {
+      "category": "Body Physics",
+      "id": "natural_fabric_drape",
+      "name": "Natural Fabric Drape",
+      "thumb": "thumbs/physics/natural_fabric_drape.png",
+      "kind": "physics"
+    },
+    {
+      "category": "Body Physics",
+      "id": "soft_body_dynamics",
+      "name": "Soft Body Dynamics",
+      "thumb": "thumbs/physics/soft_body_dynamics.png",
+      "kind": "physics"
+    },
+    {
+      "category": "Body Physics",
+      "id": "gravity_aware_folds",
+      "name": "Gravity Aware Folds",
+      "thumb": "thumbs/physics/gravity_aware_folds.png",
+      "kind": "physics"
+    },
+    {
+      "category": "Body Physics",
+      "id": "wind_swept_fabric",
+      "name": "Wind Swept Fabric",
+      "thumb": "thumbs/physics/wind_swept_fabric.png",
+      "kind": "physics"
+    },
+    {
+      "category": "Body Physics",
+      "id": "weighted_garment_hang",
+      "name": "Weighted Garment Hang",
+      "thumb": "thumbs/physics/weighted_garment_hang.png",
+      "kind": "physics"
+    },
+    {
+      "category": "Body Physics",
+      "id": "stretch_and_compression",
+      "name": "Stretch and Compression",
+      "thumb": "thumbs/physics/stretch_and_compression.png",
+      "kind": "physics"
+    },
+    {
+      "category": "Body Physics",
+      "id": "layered_clothing_interaction",
+      "name": "Layered Clothing Interaction",
+      "thumb": "thumbs/physics/layered_clothing_interaction.png",
+      "kind": "physics"
+    },
+    {
+      "category": "Body Physics",
+      "id": "sheer_fabric_translucency",
+      "name": "Sheer Fabric Translucency",
+      "thumb": "thumbs/physics/sheer_fabric_translucency.png",
+      "kind": "physics"
+    },
+    {
+      "category": "Body Physics",
+      "id": "thick_fabric_volume",
+      "name": "Thick Fabric Volume",
+      "thumb": "thumbs/physics/thick_fabric_volume.png",
+      "kind": "physics"
+    },
+    {
+      "category": "Body Physics",
+      "id": "silk_flow",
+      "name": "Silk Flow",
+      "thumb": "thumbs/physics/silk_flow.png",
+      "kind": "physics"
+    },
+    {
+      "category": "Body Physics",
+      "id": "denim_structure",
+      "name": "Denim Structure",
+      "thumb": "thumbs/physics/denim_structure.png",
+      "kind": "physics"
+    },
+    {
+      "category": "Wear House",
+      "id": "editorial_fashion",
+      "name": "Editorial Fashion",
+      "thumb": "thumbs/wear/editorial_fashion.png",
+      "kind": "wear"
+    },
+    {
+      "category": "Wear House",
+      "id": "streetwear_lookbook",
+      "name": "Streetwear Lookbook",
+      "thumb": "thumbs/wear/streetwear_lookbook.png",
+      "kind": "wear"
+    },
+    {
+      "category": "Wear House",
+      "id": "tailored_suiting",
+      "name": "Tailored Suiting",
+      "thumb": "thumbs/wear/tailored_suiting.png",
+      "kind": "wear"
+    },
+    {
+      "category": "Wear House",
+      "id": "athleisure_fit",
+      "name": "Athleisure Fit",
+      "thumb": "thumbs/wear/athleisure_fit.png",
+      "kind": "wear"
+    },
+    {
+      "category": "Wear House",
+      "id": "haute_couture_drape",
+      "name": "Haute Couture Drape",
+      "thumb": "thumbs/wear/haute_couture_drape.png",
+      "kind": "wear"
+    },
+    {
+      "category": "Wear House",
+      "id": "vintage_wardrobe",
+      "name": "Vintage Wardrobe",
+      "thumb": "thumbs/wear/vintage_wardrobe.png",
+      "kind": "wear"
+    },
+    {
+      "category": "Wear House",
+      "id": "techwear_silhouette",
+      "name": "Techwear Silhouette",
+      "thumb": "thumbs/wear/techwear_silhouette.png",
+      "kind": "wear"
+    },
+    {
+      "category": "Wear House",
+      "id": "knitwear_texture",
+      "name": "Knitwear Texture",
+      "thumb": "thumbs/wear/knitwear_texture.png",
+      "kind": "wear"
+    },
+    {
+      "category": "Wear House",
+      "id": "flowing_evening_gown",
+      "name": "Flowing Evening Gown",
+      "thumb": "thumbs/wear/flowing_evening_gown.png",
+      "kind": "wear"
+    },
+    {
+      "category": "Wear House",
+      "id": "crisp_shirt_and_trousers",
+      "name": "Crisp Shirt and Trousers",
+      "thumb": "thumbs/wear/crisp_shirt_and_trousers.png",
+      "kind": "wear"
+    },
+    {
+      "category": "Wear House",
+      "id": "layered_outerwear",
+      "name": "Layered Outerwear",
+      "thumb": "thumbs/wear/layered_outerwear.png",
+      "kind": "wear"
+    },
+    {
+      "category": "Wear House",
+      "id": "accessories_detail",
+      "name": "Accessories Detail",
+      "thumb": "thumbs/wear/accessories_detail.png",
+      "kind": "wear"
+    }
+  ],
+  "presets": [
+    {
+      "id": "editorial",
+      "label": "Editorial Fashion",
+      "blurb": "Magazine polish with silk drape and face accuracy.",
+      "tags": [
+        "Editorial Fashion",
+        "Correct Anatomy",
+        "Natural Fabric Drape",
+        "Silk Flow"
+      ],
+      "physics": "standard"
+    },
+    {
+      "id": "streetwear",
+      "label": "Streetwear Lookbook",
+      "blurb": "Layered volume, thick fabrics, grounded proportions.",
+      "tags": [
+        "Streetwear Lookbook",
+        "Thick Fabric Volume",
+        "Layered Outerwear",
+        "Correct Anatomy"
+      ],
+      "physics": "standard"
+    },
+    {
+      "id": "suiting",
+      "label": "Tailored Suiting",
+      "blurb": "Structured hang, collarbones, crisp silhouette.",
+      "tags": [
+        "Tailored Suiting",
+        "Weighted Garment Hang",
+        "Defined Collarbones"
+      ],
+      "physics": "subtle"
+    },
+    {
+      "id": "athleisure",
+      "label": "Athleisure Fit",
+      "blurb": "Muscle read and stretch/compression cloth response.",
+      "tags": [
+        "Athleisure Fit",
+        "Detailed Musculature",
+        "Stretch and Compression"
+      ],
+      "physics": "standard"
+    },
+    {
+      "id": "couture",
+      "label": "Haute Couture",
+      "blurb": "Cinematic wind, sheer layers, flowing gown energy.",
+      "tags": [
+        "Haute Couture Drape",
+        "Wind Swept Fabric",
+        "Sheer Fabric Translucency"
+      ],
+      "physics": "cinematic"
+    },
+    {
+      "id": "techwear",
+      "label": "Techwear",
+      "blurb": "Hard silhouette, layered shells, balanced stance.",
+      "tags": [
+        "Techwear Silhouette",
+        "Layered Clothing Interaction",
+        "Balanced Pose"
+      ],
+      "physics": "standard"
+    }
+  ]
+}

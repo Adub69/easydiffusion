@@ -339,6 +339,77 @@
             #wear-house-panel.open .chevron {
                 transform: rotate(90deg);
             }
+            #wear-house-toolbar-btn {
+                white-space: nowrap;
+            }
+            @media screen and (max-width: 700px) {
+                #wear-house-panel {
+                    margin: 8px 0 12px;
+                    padding: 12px;
+                    border-radius: 12px;
+                }
+                #wear-house-panel .wear-house-header {
+                    min-height: 44px;
+                }
+                #wear-house-panel .wear-house-title {
+                    font-size: 1.05rem;
+                    flex-wrap: wrap;
+                }
+                #wear-house-panel .wear-house-row {
+                    flex-direction: column;
+                    align-items: stretch;
+                    gap: 12px;
+                }
+                #wear-house-panel label.inline {
+                    min-height: 44px;
+                    padding: 8px 10px;
+                    border: 1px solid rgba(255,255,255,0.08);
+                    border-radius: 10px;
+                    justify-content: space-between;
+                }
+                #wear-house-panel select,
+                #wear-house-panel .wear-house-row button,
+                #wear-house-panel .preset-grid button {
+                    min-height: 44px;
+                    font-size: 1rem;
+                }
+                #wear-house-panel .preset-grid {
+                    grid-template-columns: 1fr 1fr;
+                    gap: 10px;
+                }
+                #prompt-toolbar {
+                    flex-wrap: wrap;
+                    gap: 8px;
+                }
+                #prompt-toolbar-right {
+                    display: flex;
+                    flex-wrap: wrap;
+                    gap: 6px;
+                    width: 100%;
+                }
+                #prompt-toolbar-right .tertiaryButton {
+                    flex: 1 1 auto;
+                    min-height: 40px;
+                }
+                #wear-house-mobile-fab {
+                    position: fixed;
+                    right: 14px;
+                    bottom: calc(14px + env(safe-area-inset-bottom, 0px));
+                    z-index: 1200;
+                    border: 0;
+                    border-radius: 999px;
+                    padding: 12px 16px;
+                    font-weight: 650;
+                    background: #d4a574;
+                    color: #1a120a;
+                    box-shadow: 0 8px 24px rgba(0,0,0,0.35);
+                }
+            }
+            @media screen and (min-width: 701px) {
+                #wear-house-mobile-fab {
+                    display: none !important;
+                }
+            }
         `
         document.head.appendChild(style)
 
@@ -421,6 +492,21 @@
                 panel.scrollIntoView({ behavior: "smooth", block: "nearest" })
             })
             toolbarRight.appendChild(toolbarBtn)
+        }
+
+        if (!document.querySelector("#wear-house-mobile-fab")) {
+            const fab = document.createElement("button")
+            fab.id = "wear-house-mobile-fab"
+            fab.type = "button"
+            fab.textContent = "Wear House"
+            fab.setAttribute("aria-label", "Open Wear House")
+            fab.addEventListener("click", () => {
+                panel.classList.add("open")
+                settings.panelOpen = true
+                saveSettings(settings)
+                panel.scrollIntoView({ behavior: "smooth", block: "start" })
+            })
+            document.body.appendChild(fab)
         }
 
         const physicsSelect = panel.querySelector("#wear-house-physics-level")

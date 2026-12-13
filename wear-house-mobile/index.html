@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0e1218" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="description" content="Wear House — browse anatomy, body physics, and fashion graphics on mobile." />
+  <title>Wear House</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="atmosphere" aria-hidden="true"></div>
+
+  <header class="hero">
+    <p class="brand">Wear House</p>
+    <h1 class="headline">Anatomy &amp; cloth physics, pocket-side.</h1>
+    <p class="lede">Browse the graphics pack on your phone — presets, figure anatomy, and fabric dynamics for fashion renders.</p>
+    <div class="hero-cta">
+      <a class="btn primary" href="#presets">Open presets</a>
+      <a class="btn ghost" href="#catalog">Browse catalog</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="presets" class="section">
+      <div class="section-head">
+        <h2>Presets</h2>
+        <p>Tap a look to preview its prompt stack.</p>
+      </div>
+      <div id="preset-list" class="preset-rail" role="list"></div>
+    </section>
+
+    <section id="catalog" class="section">
+      <div class="section-head">
+        <h2>Catalog</h2>
+        <p>Filter by anatomy, physics, or fashion.</p>
+      </div>
+      <div class="filter-bar" role="tablist" aria-label="Catalog filters">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">All</button>
+        <button class="chip" data-filter="Anatomy" role="tab" aria-selected="false">Anatomy</button>
+        <button class="chip" data-filter="Body Physics" role="tab" aria-selected="false">Physics</button>
+        <button class="chip" data-filter="Wear House" role="tab" aria-selected="false">Fashion</button>
+      </div>
+      <div id="modifier-grid" class="card-grid"></div>
+    </section>
+
+    <section class="section tip-section">
+      <h2>In Easy Diffusion</h2>
+      <p>On your desktop UI, open the <strong>Wear House</strong> button by the prompt — Anatomy Guard, physics levels, and these same presets live there.</p>
+    </section>
+  </main>
+
+  <div id="sheet" class="sheet" hidden>
+    <div class="sheet-backdrop" data-close></div>
+    <div class="sheet-panel" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+      <div class="sheet-handle" aria-hidden="true"></div>
+      <img id="sheet-thumb" class="sheet-thumb" alt="" />
+      <h3 id="sheet-title"></h3>
+      <p id="sheet-meta" class="sheet-meta"></p>
+      <ul id="sheet-tags" class="tag-list"></ul>
+      <button class="btn primary full" type="button" id="sheet-copy">Copy prompt tags</button>
+      <button class="btn ghost full" type="button" data-close>Close</button>
+    </div>
+  </div>
+
+  <nav class="bottom-nav" aria-label="Primary">
+    <a href="#presets" data-nav="presets"><span>Presets</span></a>
+    <a href="#catalog" data-nav="catalog"><span>Catalog</span></a>
+    <button type="button" id="install-hint"><span>Install</span></button>
+  </nav>
+
+  <script src="app.js"></script>
+</body>
+</html>
