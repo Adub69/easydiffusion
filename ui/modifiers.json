@@ -1741,7 +1741,7 @@
         ]
       },
       {
-        "modifier": "by Diego Velázquez",
+        "modifier": "by Diego Vel\u00e1zquez",
         "previews": [
           {
             "name": "portrait",
@@ -1767,7 +1767,7 @@
         ]
       },
       {
-        "modifier": "by Édouard Manet",
+        "modifier": "by \u00c9douard Manet",
         "previews": [
           {
             "name": "portrait",
@@ -1845,7 +1845,7 @@
         ]
       },
       {
-        "modifier": "by Gustave Doré",
+        "modifier": "by Gustave Dor\u00e9",
         "previews": [
           {
             "name": "portrait",
@@ -2092,7 +2092,7 @@
         ]
       },
       {
-        "modifier": "by Mahmoud Saïd",
+        "modifier": "by Mahmoud Sa\u00efd",
         "previews": [
           {
             "name": "portrait",
@@ -2261,7 +2261,7 @@
         ]
       },
       {
-        "modifier": "by Salvador Dalí",
+        "modifier": "by Salvador Dal\u00ed",
         "previews": [
           {
             "name": "portrait",
@@ -2339,7 +2339,7 @@
         ]
       },
       {
-        "modifier": "by Tivadar Csontváry Kosztka",
+        "modifier": "by Tivadar Csontv\u00e1ry Kosztka",
         "previews": [
           {
             "name": "portrait",
@@ -2722,6 +2722,463 @@
           {
             "name": "landscape",
             "path": "cgi_rendering/subsurface_scattering/landscape-0.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Anatomy",
+    "modifiers": [
+      {
+        "modifier": "Correct Anatomy",
+        "previews": [
+          {
+            "name": "portrait",
+            "path": "anatomy/correct_anatomy/portrait-0.png"
+          },
+          {
+            "name": "landscape",
+            "path": "anatomy/correct_anatomy/landscape-0.png"
+          }
+        ]
+      },
+      {
+        "modifier": "Natural Proportions",
+        "previews": [
+          {
+            "name": "portrait",
+            "path": "anatomy/natural_proportions/portrait-0.png"
+          },
+          {
+            "name": "landscape",
+            "path": "anatomy/natural_proportions/landscape-0.png"
+          }
+        ]
+      },
+      {
+        "modifier": "Detailed Musculature",
+        "previews": [
+          {
+            "name": "portrait",
+            "path": "anatomy/detailed_musculature/portrait-0.png"
+          },
+          {
+            "name": "landscape",
+            "path": "anatomy/detailed_musculature/landscape-0.png"
+          }
+        ]
+      },
+      {
+        "modifier": "Accurate Hands",
+        "previews": [
+          {
+            "name": "portrait",
+            "path": "anatomy/accurate_hands/portrait-0.png"
+          },
+          {
+            "name": "landscape",
+            "path": "anatomy/accurate_hands/landscape-0.png"
+          }
+        ]
+      },
+      {
+        "modifier": "Accurate Feet",
+        "previews": [
+          {
+            "name": "portrait",
+            "path": "anatomy/accurate_feet/portrait-0.png"
+          },
+          {
+            "name": "landscape",
+            "path": "anatomy/accurate_feet/landscape-0.png"
+          }
+        ]
+      },
+      {
+        "modifier": "Realistic Skin Texture",
+        "previews": [
+          {
+            "name": "portrait",
+            "path": "anatomy/realistic_skin_texture/portrait-0.png"
+          },
+          {
+            "name": "landscape",
+            "path": "anatomy/realistic_skin_texture/landscape-0.png"
+          }
+        ]
+      },
+      {
+        "modifier": "Balanced Pose",
+        "previews": [
+          {
+            "name": "portrait",
+            "path": "anatomy/balanced_pose/portrait-0.png"
+          },
+          {
+            "name": "landscape",
+            "path": "anatomy/balanced_pose/landscape-0.png"
+          }
+        ]
+      },
+      {
+        "modifier": "Anatomically Correct Face",
+        "previews": [
+          {
+            "name": "portrait",
+            "path": "anatomy/anatomically_correct_face/portrait-0.png"
+          },
+          {
+            "name": "landscape",
+            "path": "anatomy/anatomically_correct_face/landscape-0.png"
+          }
+        ]
+      },
+      {
+        "modifier": "Defined Collarbones",
+        "previews": [
+          {
+            "name": "portrait",
+            "path": "anatomy/defined_collarbones/portrait-0.png"
+          },
+          {
+            "name": "landscape",
+            "path": "anatomy/defined_collarbones/landscape-0.png"
+          }
+        ]
+      },
+      {
+        "modifier": "Natural Weight Distribution",
+        "previews": [
+          {
+            "name": "portrait",
+            "path": "anatomy/natural_weight_distribution/portrait-0.png"
+          },
+          {
+            "name": "landscape",
+            "path": "anatomy/natural_weight_distribution/landscape-0.png"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Body Physics",
+    "modifiers": [
+      {
+        "modifier": "Realistic Cloth Physics",
+        "previews": [
+          {
+            "name": "portrait",
+            "path": "body_physics/realistic_cloth_physics/portrait-0.png"
+          },
+          {
+            "name": "landscape",
+            "path": "body_physics/realistic_cloth_physics/landscape-0.png"
+          }
+        ]
+      },
+      {
+        "modifier": "Natural Fabric Drape",
+        "previews": [
+          {
+            "name": "portrait",
+            "path": "body_physics/natural_fabric_drape/portrait-0.png"
+          },
+          {
+            "name": "landscape",
+            "path": "body_physics/natural_fabric_drape/landscape-0.png"
+          }
+        ]
+      },
+      {
+        "modifier": "Soft Body Dynamics",
+        "previews": [
+          {
+            "name": "portrait",
+            "path": "body_physics/soft_body_dynamics/portrait-0.png"
+          },
+          {
+            "name": "landscape",
+            "path": "body_physics/soft_body_dynamics/landscape-0.png"
+          }
+        ]
+      },
+      {
+        "modifier": "Gravity Aware Folds",
+        "previews": [
+          {
+            "name": "portrait",
+            "path": "body_physics/gravity_aware_folds/portrait-0.png"
+          },
+          {
+            "name": "landscape",
+            "path": "body_physics/gravity_aware_folds/landscape-0.png"
+          }
+        ]
+      },
+      {
+        "modifier": "Wind Swept Fabric",
+        "previews": [
+          {
+            "name": "portrait",
+            "path": "body_physics/wind_swept_fabric/portrait-0.png"
+          },
+          {
+            "name": "landscape",
+            "path": "body_physics/wind_swept_fabric/landscape-0.png"
+          }
+        ]
+      },
+      {
+        "modifier": "Weighted Garment Hang",
+        "previews": [
+          {
+            "name": "portrait",
+            "path": "body_physics/weighted_garment_hang/portrait-0.png"
+          },
+          {
+            "name": "landscape",
+            "path": "body_physics/weighted_garment_hang/landscape-0.png"
+          }
+        ]
+      },
+      {
+        "modifier": "Stretch and Compression",
+        "previews": [
+          {
+            "name": "portrait",
+            "path": "body_physics/stretch_and_compression/portrait-0.png"
+          },
+          {
+            "name": "landscape",
+            "path": "body_physics/stretch_and_compression/landscape-0.png"
+          }
+        ]
+      },
+      {
+        "modifier": "Layered Clothing Interaction",
+        "previews": [
+          {
+            "name": "portrait",
+            "path": "body_physics/layered_clothing_interaction/portrait-0.png"
+          },
+          {
+            "name": "landscape",
+            "path": "body_physics/layered_clothing_interaction/landscape-0.png"
+          }
+        ]
+      },
+      {
+        "modifier": "Sheer Fabric Translucency",
+        "previews": [
+          {
+            "name": "portrait",
+            "path": "body_physics/sheer_fabric_translucency/portrait-0.png"
+          },
+          {
+            "name": "landscape",
+            "path": "body_physics/sheer_fabric_translucency/landscape-0.png"
+          }
+        ]
+      },
+      {
+        "modifier": "Thick Fabric Volume",
+        "previews": [
+          {
+            "name": "portrait",
+            "path": "body_physics/thick_fabric_volume/portrait-0.png"
+          },
+          {
+            "name": "landscape",
+            "path": "body_physics/thick_fabric_volume/landscape-0.png"
+          }
+        ]
+      },
+      {
+        "modifier": "Silk Flow",
+        "previews": [
+          {
+            "name": "portrait",
+            "path": "body_physics/silk_flow/portrait-0.png"
+          },
+          {
+            "name": "landscape",
+            "path": "body_physics/silk_flow/landscape-0.png"
+          }
+        ]
+      },
+      {
+        "modifier": "Denim Structure",
+        "previews": [
+          {
+            "name": "portrait",
+            "path": "body_physics/denim_structure/portrait-0.png"
+          },
+          {
+            "name": "landscape",
+            "path": "body_physics/denim_structure/landscape-0.png"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Wear House",
+    "modifiers": [
+      {
+        "modifier": "Editorial Fashion",
+        "previews": [
+          {
+            "name": "portrait",
+            "path": "wear_house/editorial_fashion/portrait-0.png"
+          },
+          {
+            "name": "landscape",
+            "path": "wear_house/editorial_fashion/landscape-0.png"
+          }
+        ]
+      },
+      {
+        "modifier": "Streetwear Lookbook",
+        "previews": [
+          {
+            "name": "portrait",
+            "path": "wear_house/streetwear_lookbook/portrait-0.png"
+          },
+          {
+            "name": "landscape",
+            "path": "wear_house/streetwear_lookbook/landscape-0.png"
+          }
+        ]
+      },
+      {
+        "modifier": "Tailored Suiting",
+        "previews": [
+          {
+            "name": "portrait",
+            "path": "wear_house/tailored_suiting/portrait-0.png"
+          },
+          {
+            "name": "landscape",
+            "path": "wear_house/tailored_suiting/landscape-0.png"
+          }
+        ]
+      },
+      {
+        "modifier": "Athleisure Fit",
+        "previews": [
+          {
+            "name": "portrait",
+            "path": "wear_house/athleisure_fit/portrait-0.png"
+          },
+          {
+            "name": "landscape",
+            "path": "wear_house/athleisure_fit/landscape-0.png"
+          }
+        ]
+      },
+      {
+        "modifier": "Haute Couture Drape",
+        "previews": [
+          {
+            "name": "portrait",
+            "path": "wear_house/haute_couture_drape/portrait-0.png"
+          },
+          {
+            "name": "landscape",
+            "path": "wear_house/haute_couture_drape/landscape-0.png"
+          }
+        ]
+      },
+      {
+        "modifier": "Vintage Wardrobe",
+        "previews": [
+          {
+            "name": "portrait",
+            "path": "wear_house/vintage_wardrobe/portrait-0.png"
+          },
+          {
+            "name": "landscape",
+            "path": "wear_house/vintage_wardrobe/landscape-0.png"
+          }
+        ]
+      },
+      {
+        "modifier": "Techwear Silhouette",
+        "previews": [
+          {
+            "name": "portrait",
+            "path": "wear_house/techwear_silhouette/portrait-0.png"
+          },
+          {
+            "name": "landscape",
+            "path": "wear_house/techwear_silhouette/landscape-0.png"
+          }
+        ]
+      },
+      {
+        "modifier": "Knitwear Texture",
+        "previews": [
+          {
+            "name": "portrait",
+            "path": "wear_house/knitwear_texture/portrait-0.png"
+          },
+          {
+            "name": "landscape",
+            "path": "wear_house/knitwear_texture/landscape-0.png"
+          }
+        ]
+      },
+      {
+        "modifier": "Flowing Evening Gown",
+        "previews": [
+          {
+            "name": "portrait",
+            "path": "wear_house/flowing_evening_gown/portrait-0.png"
+          },
+          {
+            "name": "landscape",
+            "path": "wear_house/flowing_evening_gown/landscape-0.png"
+          }
+        ]
+      },
+      {
+        "modifier": "Crisp Shirt and Trousers",
+        "previews": [
+          {
+            "name": "portrait",
+            "path": "wear_house/crisp_shirt_and_trousers/portrait-0.png"
+          },
+          {
+            "name": "landscape",
+            "path": "wear_house/crisp_shirt_and_trousers/landscape-0.png"
+          }
+        ]
+      },
+      {
+        "modifier": "Layered Outerwear",
+        "previews": [
+          {
+            "name": "portrait",
+            "path": "wear_house/layered_outerwear/portrait-0.png"
+          },
+          {
+            "name": "landscape",
+            "path": "wear_house/layered_outerwear/landscape-0.png"
+          }
+        ]
+      },
+      {
+        "modifier": "Accessories Detail",
+        "previews": [
+          {
+            "name": "portrait",
+            "path": "wear_house/accessories_detail/portrait-0.png"
+          },
+          {
+            "name": "landscape",
+            "path": "wear_house/accessories_detail/landscape-0.png"
           }
         ]
       }

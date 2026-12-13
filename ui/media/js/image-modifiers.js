@@ -68,7 +68,7 @@ function createModifierCard(name, previews, removeBy) {
 
     modifierCard.dataset.fullName = name // preserve the full name
     regularLabel.dataset.fullName = name // preserve the full name, legacy support for older plugins
-    
+
     longLabel.innerText = getFormattedLabel(maxLabelLength * 2)
     regularLabel.innerText = getFormattedLabel(maxLabelLength)
 
@@ -79,7 +79,7 @@ function createModifierCard(name, previews, removeBy) {
             modifierCard.title = `"${name}"`
         }
     }
-    
+
     return modifierCard
 }
 
@@ -168,7 +168,7 @@ async function loadModifiers() {
                 const isInitiallyOpen = false // idx === res.length - 1
                 const removeBy = modifierGroup === "Artist" ? true : false // only remove "By " for artists
 
-                createModifierGroup(modifierGroup, isInitiallyOpen, removeBy) 
+                createModifierGroup(modifierGroup, isInitiallyOpen, removeBy)
             })
 
             createCollapsibles(editorModifierEntries)
@@ -282,7 +282,7 @@ function refreshTagsList(inactiveTags) {
         editorTagsContainer.style.display = "block"
     }
 
-    if(activeTags.length > 15) {
+    if (activeTags.length > 15) {
         editorModifierTagsList.style["overflow-y"] = "auto"
     } else {
         editorModifierTagsList.style["overflow-y"] = "unset"
@@ -320,14 +320,15 @@ function refreshTagsList(inactiveTags) {
 }
 
 function toggleCardState(modifierName, makeActive) {
-    const cards = [...document.querySelectorAll("#editor-modifiers .modifier-card")]
-        .filter(cardElem => trimModifiers(cardElem.dataset.fullName) == trimModifiers(modifierName))
+    const cards = [...document.querySelectorAll("#editor-modifiers .modifier-card")].filter(
+        (cardElem) => trimModifiers(cardElem.dataset.fullName) == trimModifiers(modifierName)
+    )
 
     const cardExists = typeof cards == "object" && cards?.length > 0
 
     if (cardExists) {
         const card = cards[0]
-    
+
         if (makeActive) {
             card.classList.add(activeCardClass)
             card.querySelector(".modifier-card-image-overlay").innerText = "-"
@@ -341,12 +342,16 @@ function toggleCardState(modifierName, makeActive) {
 function changePreviewImages(val) {
     const previewImages = document.querySelectorAll(".modifier-card-image-container img")
 
-    const previewArr = modifiers.flatMap((x) => x.modifiers.map((m) => m.previews))
-        .map((x) => x.reduce((obj, preview) => {
-            obj[preview.name] = preview.path
+    const previewArr = modifiers
+        .flatMap((x) => x.modifiers.map((m) => m.previews))
+        .filter((previews) => Array.isArray(previews) && previews.length > 0)
+        .map((x) =>
+            x.reduce((obj, preview) => {
+                obj[preview.name] = preview.path
 
-            return obj
-        }, {}))
+                return obj
+            }, {})
+        )
 
     previewImages.forEach((previewImage) => {
         const currentPreviewType = previewImage.getAttribute("preview-type")
@@ -416,8 +421,9 @@ function hideModifierContainer() {
 function checkIfClickedOutsideDropdownElem(e) {
     const clickedElement = e.target
 
-    const clickedInsideSpecificElems = [modifierDropdown, editorModifiersContainer, modifierSettingsDialog].some((div) => 
-        div && (div.contains(clickedElement) || div === clickedElement))
+    const clickedInsideSpecificElems = [modifierDropdown, editorModifiersContainer, modifierSettingsDialog].some(
+        (div) => div && (div.contains(clickedElement) || div === clickedElement)
+    )
 
     if (!clickedInsideSpecificElems && !modifierPanelFreezed) {
         hideModifierContainer()
@@ -454,14 +460,12 @@ modifierSettingsDialog.addEventListener("keydown", function(e) {
     }
 })
 
-modifierDropdown.addEventListener("click", e => {
+modifierDropdown.addEventListener("click", (e) => {
     const targetElem = e.target
     const isDropdownActive = targetElem.dataset.active == "true" ? true : false
 
-    if (!isDropdownActive) 
-        showModifierContainer()
-    else
-        hideModifierContainer()
+    if (!isDropdownActive) showModifierContainer()
+    else hideModifierContainer()
 })
 
 let collapsiblesBtnState = false
@@ -509,7 +513,7 @@ modifiersContainerSizeBtn.addEventListener("click", (e) => {
 
     modifiersMainContainer.classList.toggle("modifiers-maximized")
 
-    if(containerSizeBtnState) {
+    if (containerSizeBtnState) {
         revertIconClasses.forEach((c) => btnElem.classList.remove(c))
         maximizeIconClasses.forEach((c) => btnElem.classList.add(c))
 
@@ -517,7 +521,7 @@ modifiersContainerSizeBtn.addEventListener("click", (e) => {
     } else {
         maximizeIconClasses.forEach((c) => btnElem.classList.remove(c))
         revertIconClasses.forEach((c) => btnElem.classList.add(c))
-        
+
         containerSizeBtnState = true
     }
 })
@@ -541,14 +545,13 @@ new MutationObserver(() => {
     if (!isActive) {
         modifierPanelFreezed = true
 
-        setTimeout(() => modifierPanelFreezed = false, 25)
+        setTimeout(() => (modifierPanelFreezed = false), 25)
     }
 }).observe(modifierSettingsDialog, { attributes: true })
 
 modifierSettingsCloseBtn.addEventListener("click", (e) => {
-    modifierSettingsDialog.close()    
+    modifierSettingsDialog.close()
 })
 
 modalDialogCloseOnBackdropClick(modifierSettingsDialog)
 makeDialogDraggable(modifierSettingsDialog)
-
